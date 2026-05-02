@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavourCart - Premium Recipes Marketplace</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-utensils"></i> FlavourCart
+            </a>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search for recipes, chefs...">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="#recipes">Recipes</a>
+                <a href="pages/blog.html">Blog</a>
+                <a href="pages/dashboard.html">Chef Dashboard</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="pages/wishlist.html" title="Wishlist"><i class="fa-regular fa-heart"></i></a>
+                <a href="pages/cart.html" title="Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">2</span>
+                </a>
+                <a href="pages/login.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Master the Art of Cooking</h1>
+            <p>Discover, purchase, and download premium recipes from world-class chefs. Bring restaurant-quality dishes to your home kitchen.</p>
+            <div class="hero-search">
+                <input type="text" placeholder="What do you want to cook today?">
+                <button>Explore Recipes</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories container">
+        <h2 class="section-title">Explore Categories</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fa-solid fa-carrot"></i>
+                </div>
+                <h3>Vegetarian</h3>
+                <p>Fresh & wholesome</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fa-solid fa-drumstick-bite"></i>
+                </div>
+                <h3>Non-Veg</h3>
+                <p>Meat & poultry</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fa-solid fa-ice-cream"></i>
+                </div>
+                <h3>Desserts</h3>
+                <p>Sweet treats</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fa-solid fa-apple-whole"></i>
+                </div>
+                <h3>Healthy Diet</h3>
+                <p>Nutritious & light</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Recipes -->
+    <section id="recipes" class="recipes">
+        <div class="container">
+            <h2 class="section-title">Premium Featured Recipes</h2>
+            <div class="recipe-grid">
+                <!-- Recipe 1 -->
+                <div class="recipe-card">
+                    <span class="recipe-badge">Best Seller</span>
+                    <div class="recipe-wishlist"><i class="fa-regular fa-heart"></i></div>
+                    <img src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=800&auto=format&fit=crop" alt="Creamy Pasta" class="recipe-img">
+                    <div class="recipe-content">
+                        <div class="recipe-meta">
+                            <span><i class="fa-regular fa-clock"></i> 45 mins</span>
+                            <span><i class="fa-solid fa-fire"></i> Medium</span>
+                        </div>
+                        <h3 class="recipe-title"><a href="pages/recipe-detail.html">Authentic Italian Carbonara</a></h3>
+                        <div class="recipe-author">
+                            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=100&auto=format&fit=crop" alt="Chef">
+                            <span>By Chef Marco</span>
+                        </div>
+                        <div class="recipe-footer">
+                            <div class="recipe-price">$4.99</div>
+                            <div class="recipe-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.9 (120 reviews)</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline" style="width: 100%; margin-top: 15px;" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Recipe 2 -->
+                <div class="recipe-card">
+                    <div class="recipe-wishlist"><i class="fa-regular fa-heart"></i></div>
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800&auto=format&fit=crop" alt="Butter Chicken" class="recipe-img">
+                    <div class="recipe-content">
+                        <div class="recipe-meta">
+                            <span><i class="fa-regular fa-clock"></i> 60 mins</span>
+                            <span><i class="fa-solid fa-fire"></i> Hard</span>
+                        </div>
+                        <h3 class="recipe-title"><a href="pages/recipe-detail.html">Classic Butter Chicken</a></h3>
+                        <div class="recipe-author">
+                            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=100&auto=format&fit=crop" alt="Chef">
+                            <span>By Chef Aisha</span>
+                        </div>
+                        <div class="recipe-footer">
+                            <div class="recipe-price">$5.99</div>
+                            <div class="recipe-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.8 (95 reviews)</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline" style="width: 100%; margin-top: 15px;" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Recipe 3 -->
+                <div class="recipe-card">
+                    <span class="recipe-badge" style="background: var(--secondary)">New</span>
+                    <div class="recipe-wishlist"><i class="fa-regular fa-heart"></i></div>
+                    <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=800&auto=format&fit=crop" alt="Avocado Toast" class="recipe-img">
+                    <div class="recipe-content">
+                        <div class="recipe-meta">
+                            <span><i class="fa-regular fa-clock"></i> 15 mins</span>
+                            <span><i class="fa-solid fa-fire"></i> Easy</span>
+                        </div>
+                        <h3 class="recipe-title"><a href="pages/recipe-detail.html">Gourmet Avocado Toast</a></h3>
+                        <div class="recipe-author">
+                            <img src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=100&auto=format&fit=crop" alt="Chef">
+                            <span>By Chef Sarah</span>
+                        </div>
+                        <div class="recipe-footer">
+                            <div class="recipe-price">$2.99</div>
+                            <div class="recipe-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.7 (45 reviews)</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline" style="width: 100%; margin-top: 15px;" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#" class="btn btn-primary">View All Recipes</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <h2>Are You a Culinary Expert?</h2>
+            <p>Join FlavourCart as a chef, share your secret recipes with the world, and earn money for every download.</p>
+            <a href="pages/signup.html" class="btn">Become a Seller</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2><i class="fa-solid fa-utensils"></i> FlavourCart</h2>
+                    <p>Your ultimate destination for premium, restaurant-quality recipes. Cook like a pro, right at home.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#recipes">Recipes</a></li>
+                        <li><a href="pages/blog.html">Blog</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Newsletter</h3>
+                    <p style="color: #aaa; margin-bottom: 15px;">Subscribe for new recipes and cooking tips.</p>
+                    <div class="search-bar" style="width: 100%;">
+                        <input type="email" placeholder="Your email address">
+                        <button><i class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FlavourCart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

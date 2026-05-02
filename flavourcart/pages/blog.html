@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - FlavourCart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .page-header {
+            background-color: var(--dark);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 2.5rem;
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 60px 0;
+        }
+        .blog-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+        .blog-img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+        .blog-content {
+            padding: 20px;
+        }
+        .blog-meta {
+            color: var(--gray);
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+            display: flex;
+            gap: 15px;
+        }
+        .blog-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .blog-excerpt {
+            color: #555;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+        .read-more {
+            color: var(--primary);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .read-more:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-utensils"></i> FlavourCart
+            </a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#recipes">Recipes</a>
+                <a href="blog.html" style="color: var(--primary);">Blog</a>
+            </nav>
+            <div class="nav-icons">
+                <a href="cart.html" title="Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Culinary Journal</h1>
+            <p>Free recipes, cooking tips, and food stories</p>
+        </div>
+    </div>
+
+    <section class="container blog-grid">
+        <!-- Blog 1 -->
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&auto=format&fit=crop" alt="Kitchen" class="blog-img">
+            <div class="blog-content">
+                <div class="blog-meta">
+                    <span><i class="fa-regular fa-calendar"></i> May 2, 2026</span>
+                    <span><i class="fa-solid fa-tag"></i> Tips</span>
+                </div>
+                <h3 class="blog-title"><a href="#">5 Essential Kitchen Tools Every Home Cook Needs</a></h3>
+                <p class="blog-excerpt">Upgrade your cooking game with these must-have kitchen gadgets that will save you time and improve your dishes.</p>
+                <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog 2 -->
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1495195134817-a1a18bd248df?w=800&auto=format&fit=crop" alt="Spices" class="blog-img">
+            <div class="blog-content">
+                <div class="blog-meta">
+                    <span><i class="fa-regular fa-calendar"></i> April 28, 2026</span>
+                    <span><i class="fa-solid fa-tag"></i> Free Recipe</span>
+                </div>
+                <h3 class="blog-title"><a href="#">The Secret to the Perfect Spice Blend</a></h3>
+                <p class="blog-excerpt">Learn how to toast and grind your own spices at home for maximum flavor in your curries and marinades.</p>
+                <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog 3 -->
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1481070555726-e2fe83477d15?w=800&auto=format&fit=crop" alt="Baking" class="blog-img">
+            <div class="blog-content">
+                <div class="blog-meta">
+                    <span><i class="fa-regular fa-calendar"></i> April 20, 2026</span>
+                    <span><i class="fa-solid fa-tag"></i> Baking</span>
+                </div>
+                <h3 class="blog-title"><a href="#">Why Your Sourdough Starter Isn't Rising</a></h3>
+                <p class="blog-excerpt">Troubleshooting common sourdough issues and how to maintain a healthy, active starter for perfect bread.</p>
+                <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="margin-top: 0; padding-top: 20px;">
+                <p>&copy; 2026 FlavourCart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

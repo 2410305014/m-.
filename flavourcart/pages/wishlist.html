@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist - FlavourCart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .page-header {
+            background-color: var(--dark);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 2.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-utensils"></i> FlavourCart
+            </a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#recipes">Recipes</a>
+            </nav>
+            <div class="nav-icons">
+                <a href="wishlist.html" title="Wishlist" style="color: var(--primary);"><i class="fa-solid fa-heart"></i></a>
+                <a href="cart.html" title="Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>My Wishlist</h1>
+            <p>Recipes you've saved for later</p>
+        </div>
+    </div>
+
+    <section class="recipes container" style="padding-top: 60px;">
+        <div class="recipe-grid">
+            <!-- Recipe -->
+            <div class="recipe-card">
+                <div class="recipe-wishlist active"><i class="fa-solid fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=800&auto=format&fit=crop" alt="Avocado Toast" class="recipe-img">
+                <div class="recipe-content">
+                    <div class="recipe-meta">
+                        <span><i class="fa-regular fa-clock"></i> 15 mins</span>
+                        <span><i class="fa-solid fa-fire"></i> Easy</span>
+                    </div>
+                    <h3 class="recipe-title"><a href="recipe-detail.html">Gourmet Avocado Toast</a></h3>
+                    <div class="recipe-author">
+                        <img src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=100&auto=format&fit=crop" alt="Chef">
+                        <span>By Chef Sarah</span>
+                    </div>
+                    <div class="recipe-footer">
+                        <div class="recipe-price">$2.99</div>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 15px;" onclick="addToCart(this)">Move to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="margin-top: 0; padding-top: 20px;">
+                <p>&copy; 2026 FlavourCart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

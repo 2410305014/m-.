@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentic Italian Carbonara - FlavourCart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .recipe-header {
+            padding: 40px 0;
+            background: var(--white);
+        }
+        .recipe-header-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        .recipe-main-img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+        .recipe-info h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        .recipe-tags {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .tag {
+            background: #fff0eb;
+            color: var(--primary);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        .recipe-quick-info {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+            padding: 20px 0;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+        }
+        .quick-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .quick-item i {
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+        .quick-text span {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--gray);
+        }
+        .quick-text strong {
+            font-size: 1.1rem;
+        }
+        .recipe-purchase {
+            background: var(--light);
+            padding: 25px;
+            border-radius: var(--radius);
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .price-block .price {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+        .price-block .unlock {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+        .recipe-content-section {
+            padding: 60px 0;
+        }
+        .recipe-grid-layout {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 50px;
+        }
+        .ingredients-box {
+            background: var(--white);
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 100px;
+        }
+        .ingredients-box h3, .instructions h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--primary);
+            display: inline-block;
+        }
+        .ingredient-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .ingredient-list li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: var(--secondary);
+        }
+        .step {
+            margin-bottom: 30px;
+        }
+        .step h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+        .step p {
+            font-size: 1.1rem;
+            color: #444;
+        }
+        .premium-blur {
+            position: relative;
+            user-select: none;
+        }
+        .premium-blur p {
+            filter: blur(5px);
+            color: #999;
+        }
+        .premium-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: rgba(255,255,255,0.7);
+            z-index: 10;
+        }
+        
+        @media (max-width: 900px) {
+            .recipe-header-container, .recipe-grid-layout {
+                grid-template-columns: 1fr;
+            }
+            .recipe-main-img {
+                height: 300px;
+            }
+            .ingredients-box {
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-utensils"></i> FlavourCart
+            </a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#recipes">Recipes</a>
+            </nav>
+            <div class="nav-icons">
+                <a href="cart.html" title="Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Recipe Header -->
+    <section class="recipe-header">
+        <div class="container recipe-header-container">
+            <img src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=800&auto=format&fit=crop" alt="Creamy Pasta Carbonara" class="recipe-main-img">
+            <div class="recipe-info">
+                <div class="recipe-tags">
+                    <span class="tag">Italian</span>
+                    <span class="tag">Pasta</span>
+                    <span class="tag">Dinner</span>
+                </div>
+                <h1>Authentic Italian Carbonara</h1>
+                <p style="font-size: 1.1rem; color: var(--gray); margin-bottom: 20px;">A classic Roman pasta dish made with eggs, cheese, pancetta, and black pepper. Rich, creamy, and completely authentic.</p>
+                
+                <div class="recipe-author" style="margin-bottom: 20px;">
+                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=100&auto=format&fit=crop" alt="Chef">
+                    <span>By <strong>Chef Marco</strong></span>
+                    <span style="color: var(--warning); margin-left: 15px;"><i class="fa-solid fa-star"></i> 4.9 (120 Reviews)</span>
+                </div>
+
+                <div class="recipe-quick-info">
+                    <div class="quick-item">
+                        <i class="fa-regular fa-clock"></i>
+                        <div class="quick-text">
+                            <span>Prep & Cook</span>
+                            <strong>45 mins</strong>
+                        </div>
+                    </div>
+                    <div class="quick-item">
+                        <i class="fa-solid fa-utensils"></i>
+                        <div class="quick-text">
+                            <span>Servings</span>
+                            <strong>4 People</strong>
+                        </div>
+                    </div>
+                    <div class="quick-item">
+                        <i class="fa-solid fa-fire"></i>
+                        <div class="quick-text">
+                            <span>Difficulty</span>
+                            <strong>Medium</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-purchase">
+                    <div class="price-block">
+                        <div class="price">$4.99</div>
+                        <div class="unlock">Unlock full recipe & video</div>
+                    </div>
+                    <button class="btn btn-primary" style="padding: 15px 30px; font-size: 1.1rem;" onclick="addToCart(this)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Content -->
+    <section class="recipe-content-section container">
+        <div class="recipe-grid-layout">
+            <!-- Ingredients Sidebar -->
+            <div>
+                <div class="ingredients-box">
+                    <h3>Ingredients</h3>
+                    <ul class="ingredient-list">
+                        <li>400g Spaghetti or Rigatoni</li>
+                        <li>200g Guanciale or Pancetta</li>
+                        <li>4 Large eggs (room temp)</li>
+                        <li>100g Pecorino Romano (grated)</li>
+                        <li>50g Parmigiano Reggiano</li>
+                        <li>Freshly cracked black pepper</li>
+                        <li>Coarse sea salt</li>
+                    </ul>
+                    <div style="margin-top: 20px; padding: 15px; background: #fff8e1; border-radius: 8px; font-size: 0.9rem;">
+                        <i class="fa-solid fa-circle-info" style="color: var(--warning);"></i> <strong>Chef's Tip:</strong> Never use cream in authentic Carbonara! The creaminess comes from the emulsion of cheese, egg, and pasta water.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Instructions -->
+            <div class="instructions">
+                <h3>Step-by-Step Instructions</h3>
+                
+                <div class="step">
+                    <h4>Step 1: Prepare the Meat</h4>
+                    <p>Cut the guanciale or pancetta into thick strips (about 1cm wide). Place a large skillet over medium heat and add the meat. Cook slowly to render the fat, until crispy but not burnt (about 10 minutes). Remove from heat but keep the fat in the pan.</p>
+                </div>
+
+                <div class="step">
+                    <h4>Step 2: Prepare the Sauce Mix</h4>
+                    <p>In a bowl, whisk the eggs. Add the grated Pecorino Romano, Parmigiano Reggiano, and a generous amount of black pepper. Whisk until it forms a thick paste. This is your "sauce".</p>
+                </div>
+
+                <div class="step premium-blur">
+                    <h4>Step 3: Cook the Pasta (Premium Content)</h4>
+                    <p>Boil water in a large pot. Add salt (less than usual, as the cheese and pork are salty). Add pasta and cook until al dente. Reserve at least 1 cup of starchy pasta water before draining. Do not rinse the pasta. Transfer the hot pasta directly into the skillet with the rendered pork fat.</p>
+                    <div class="premium-overlay">
+                        <i class="fa-solid fa-lock" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 10px;"></i>
+                        <h4 style="color: var(--dark);">Unlock Full Recipe</h4>
+                        <p style="margin-bottom: 15px;">Purchase to reveal all steps, tips, and the full video tutorial.</p>
+                        <button class="btn btn-primary" onclick="addToCart(this)">Buy Now for $4.99</button>
+                    </div>
+                </div>
+                
+                <div class="step premium-blur">
+                    <h4>Step 4: The Emulsion Magic (Premium Content)</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="margin-top: 0; padding-top: 20px;">
+                <p>&copy; 2026 FlavourCart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
